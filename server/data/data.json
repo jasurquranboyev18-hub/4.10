@@ -1,9 +1,12 @@
 [
     {
-        "title":"a",
-        "price" : 12,
-        "count":0
-
-    }
-
+  "title": "test",
+  "price": 1000,
+  "count": 10
+},
+{
+  "title": "pest",
+  "price": 100,
+  "count": 120
+}
 ]

@@ -25,10 +25,10 @@ p{
   padding: 0;
 
   }
-table thead  tr :nth-child(even){
+table thead  tr{
   --bs-table-bg:rgb(156,156,156) !important
 }
 
-table tbody  tr :nth-child(odd){
-  --bs-table-bg:red !important
+table tbody  tr :nth-child(even){
+  --bs-table-bg:red(223,222,222) !important;
 }
